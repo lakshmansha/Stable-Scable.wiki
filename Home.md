@@ -3,10 +3,11 @@
 Through this blog, we will improve and handle complex situations on Project & Product.
 It focused on Developers to scale their knowledge with the latest technology on trends.
 
-## Latest Blog Added is **[Make Room for Magic](./Make%20Room%20for%20Magic)**
+## Latest Blog Added is **[Handling Priority](./Handling%20Priority)**
 
 ## Pages are
 
 - [Be Positive](./be%20positive)
 - [Learn to Un-Learn](./Learn%20to%20Un-Learn)
 - [Make Room for Magic](./Make%20Room%20for%20Magic)
+- [Handling Priority](./Handling%20Priority)
