@@ -3,7 +3,7 @@
 Through this blog, we will improve and handle complex situations on Project & Product.
 It focused on Developers to scale their knowledge with the latest technology on trends.
 
-## Latest Blog Added is **[Handling Priority](./Handling%20Priority)**
+## Latest Blog Added is **[Be Adamant](./Be%20Adamant)**
 
 ## Pages are
 
@@ -11,3 +11,4 @@ It focused on Developers to scale their knowledge with the latest technology on 
 - [Learn to Un-Learn](./Learn%20to%20Un-Learn)
 - [Make Room for Magic](./Make%20Room%20for%20Magic)
 - [Handling Priority](./Handling%20Priority)
+- [Be Adamant](./Be%20Adamant)
