@@ -3,7 +3,7 @@
 Through this blog, we will improve and handle complex situations on Project & Product.
 It focused on Developers to scale their knowledge with the latest technology on trends.
 
-## Latest Blog Added is **[Be Adamant](./Be%20Adamant)**
+## Latest Blog Added is **[Share Wisdom](./Share%20Wisdom)**
 
 ## Pages are
 
@@ -12,3 +12,4 @@ It focused on Developers to scale their knowledge with the latest technology on 
 - [Make Room for Magic](./Make%20Room%20for%20Magic)
 - [Handling Priority](./Handling%20Priority)
 - [Be Adamant](./Be%20Adamant)
+- [Share Wisdom](./Share%20Wisdom)
