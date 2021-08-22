@@ -3,7 +3,7 @@
 Through this blog, we will improve and handle complex situations on Project & Product.
 It focused on Developers to scale their knowledge with the latest technology on trends.
 
-## Latest Blog Added is **[Share Wisdom](./Share%20Wisdom)**
+## Latest Blog Added is **[Share Credits](./Share%20Credits)**
 
 ## Pages are
 
@@ -13,3 +13,4 @@ It focused on Developers to scale their knowledge with the latest technology on 
 - [Handling Priority](./Handling%20Priority)
 - [Be Adamant](./Be%20Adamant)
 - [Share Wisdom](./Share%20Wisdom)
+- [Share Credits](./Share%20Credits)

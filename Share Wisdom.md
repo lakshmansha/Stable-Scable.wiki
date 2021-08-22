@@ -21,7 +21,7 @@ Share wisdom is a process you should have in IT Sector. Let us know why
 - Earns your Respect.
 - Builds your Reputation.
 
-If we share the wisdom, you and our team will grow a lot 
+If we share the wisdom, you and our team will grow a lot.
 
 Keep Learning, Explore New Skills, Enjoy your life.
 
