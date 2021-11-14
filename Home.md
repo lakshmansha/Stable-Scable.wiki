@@ -3,7 +3,7 @@
 Through this blog, we will improve and handle complex situations on Project & Product.
 It focused on Developers to scale their knowledge with the latest technology on trends.
 
-## Latest Blog Added is **[Know Your Environment](./Know%20Your%20Environment)**
+## Latest Blog Added is **[Embrace Conflict](./Embrace%20Conflict)**
 
 ## Pages are
 
@@ -16,3 +16,4 @@ It focused on Developers to scale their knowledge with the latest technology on 
 - [Share Credits](./Share%20Credits)
 - [Follow Process](./Follow%20Process)
 - [Know Your Environment](./Know%20Your%20Environment)
+- [Embrace Conflict](./Embrace%20Conflict)
