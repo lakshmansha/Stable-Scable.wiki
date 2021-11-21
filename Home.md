@@ -3,7 +3,7 @@
 Through this blog, we will improve and handle complex situations on Project & Product.
 It focused on Developers to scale their knowledge with the latest technology on trends.
 
-## Latest Blog Added is **[Embrace Conflict](./Embrace%20Conflict)**
+## Latest Blog Added is **[Mentorship Matters](./Mentorship%20Matters)**
 
 ## Pages are
 
@@ -17,3 +17,4 @@ It focused on Developers to scale their knowledge with the latest technology on 
 - [Follow Process](./Follow%20Process)
 - [Know Your Environment](./Know%20Your%20Environment)
 - [Embrace Conflict](./Embrace%20Conflict)
+- [Mentorship Matters](./Mentorship%20Matters)
