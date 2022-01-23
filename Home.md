@@ -3,7 +3,7 @@
 Through this blog, we will improve and handle complex situations on Project & Product.
 It focused on Developers to scale their knowledge with the latest technology on trends.
 
-## Latest Blog Added is **[Redefining Boundaries](./Redefining%20Boundaries)**
+## Latest Blog Added is **[No Data No Scale](./No%20Data%20No%20Scale)**
 
 ## Pages are
 
